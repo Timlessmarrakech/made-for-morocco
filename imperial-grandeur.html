@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imperial Grandeur | Made For Morocco</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: '#A98F4F',
+              indigo: '#2E294E',
+              cream: '#FAF8EF',
+              terracotta: '#994F36',
+              patterned: '#EEE9D5',
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              display: ['"Cinzel"', 'serif'],
+              sans: ['"Lato"', 'sans-serif'],
+            },
+            backgroundImage: {
+              'pattern-subtle': "url('https://www.transparenttextures.com/patterns/arabesque.png')",
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.8s ease-out',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #FAF8EF; }
+      ::-webkit-scrollbar-thumb { background: #A98F4F; border-radius: 4px; }
+    </style>
+  </head>
+  <body class="bg-cream text-indigo font-sans antialiased overflow-x-hidden">
+    
+    <!-- Navigation (Static) -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-md py-2 border-b border-gold/20 shadow-sm transition-all">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+         <a href="/" class="flex items-center justify-center">
+            <img src="https://i.postimg.cc/TYP0HK43/Untitled-design-(1).png" alt="Made For Morocco" class="h-20 w-auto object-contain" />
+         </a>
+         <a href="/" class="text-indigo font-display tracking-widest text-sm hover:text-gold transition-colors border border-indigo px-4 py-2">
+            RETURN HOME
+         </a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[60vh] md:h-[70vh] flex items-center justify-center overflow-hidden mt-24 md:mt-0">
+        <div class="absolute inset-0 z-0">
+          <img 
+            src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?q=80&w=1600&auto=format&fit=crop" 
+            alt="Imperial Grandeur" 
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-indigo/40 mix-blend-multiply"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-cream via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto mt-10 animate-fade-in">
+          <span class="text-gold font-display tracking-[0.3em] uppercase text-sm md:text-base mb-4 block">Signature Collection</span>
+          <h1 class="text-5xl md:text-8xl font-display text-cream drop-shadow-2xl mb-6">
+            Imperial <span class="text-gold italic font-serif">Grandeur</span>
+          </h1>
+          <p class="font-serif text-lg md:text-2xl text-cream/90 italic max-w-2xl mx-auto leading-relaxed">
+            "A royal passage through the dynasties, exploring the ancient medinas and majestic palaces of Fes, Meknes, and Marrakech."
+          </p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="max-w-7xl mx-auto px-6 py-16 -mt-10 relative z-20">
+       
+       <!-- Customization Note -->
+       <div class="bg-indigo text-cream p-8 md:p-12 shadow-2xl rounded-sm mb-20 text-center border border-gold/20">
+          <h3 class="font-display text-2xl text-gold mb-4">Your Canvas, Our Paint</h3>
+          <p class="font-serif italic text-lg md:text-xl opacity-80 max-w-3xl mx-auto">
+             "Please note: The itinerary below is merely a starting point—a spark of inspiration. 
+             At Made For Morocco, every detail is tailored to your rhythm, tastes, and desires. 
+             We invite you to customize everything from the pace to the pillow menu."
+          </p>
+       </div>
+
+       <!-- Highlights Gallery -->
+       <div class="mb-24">
+          <div class="text-center mb-12">
+             <h2 class="text-4xl font-display text-indigo">Journey Highlights</h2>
+             <div class="w-20 h-[1px] bg-gold mx-auto mt-4"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+             <!-- Card 1 -->
+             <div class="group relative overflow-hidden shadow-lg h-[400px]">
+                <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Marrakech" />
+                <div class="absolute inset-0 bg-gradient-to-t from-indigo/90 to-transparent flex flex-col justify-end p-8">
+                   <h3 class="text-2xl font-serif text-gold mb-2">Marrakech</h3>
+                   <p class="text-white/80 text-sm">Sunset cocktails overlooking the Koutoubia and private tours of the Bahia Palace.</p>
+                </div>
+             </div>
+             <!-- Card 2 -->
+             <div class="group relative overflow-hidden shadow-lg h-[400px] lg:mt-12">
+                <img src="https://images.unsplash.com/photo-1553898439-93ac04cfe972?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Fes" />
+                <div class="absolute inset-0 bg-gradient-to-t from-indigo/90 to-transparent flex flex-col justify-end p-8">
+                   <h3 class="text-2xl font-serif text-gold mb-2">Fes</h3>
+                   <p class="text-white/80 text-sm">A private pottery workshop with master artisans in the world's oldest medina.</p>
+                </div>
+             </div>
+             <!-- Card 3 -->
+             <div class="group relative overflow-hidden shadow-lg h-[400px]">
+                <img src="https://images.unsplash.com/photo-1564507004663-b6dfb3c824d5?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Volubilis" />
+                <div class="absolute inset-0 bg-gradient-to-t from-indigo/90 to-transparent flex flex-col justify-end p-8">
+                   <h3 class="text-2xl font-serif text-gold mb-2">Volubilis</h3>
+                   <p class="text-white/80 text-sm">Walk among preserved Roman mosaics with a private archaeologist guide.</p>
+                </div>
+             </div>
+          </div>
+       </div>
+
+       <!-- Enquiry Section -->
+       <div class="grid lg:grid-cols-2 gap-16 items-center bg-white p-8 md:p-16 shadow-xl border-t-4 border-gold">
+          <div>
+             <span class="text-terracotta font-display tracking-widest text-sm uppercase">Begin The Conversation</span>
+             <h2 class="text-4xl md:text-5xl font-display text-indigo mt-4 mb-6">Design Your <br/>Imperial Journey</h2>
+             <p class="font-serif text-indigo/70 text-lg mb-8 leading-relaxed">
+                Tell us about your dream trip. Whether you wish to extend your stay in the desert, add a culinary class, 
+                or upgrade to a private villa, our team is ready to weave your perfect itinerary.
+             </p>
+             <ul class="space-y-4 text-indigo/80 font-sans text-sm">
+                <li class="flex items-center gap-3"><span class="w-2 h-2 bg-gold rounded-full"></span> 100% Tailor-Made</li>
+                <li class="flex items-center gap-3"><span class="w-2 h-2 bg-gold rounded-full"></span> 24/7 Concierge Support</li>
+                <li class="flex items-center gap-3"><span class="w-2 h-2 bg-gold rounded-full"></span> Expert Local Guides</li>
+             </ul>
+          </div>
+
+          <form class="space-y-6">
+             <div class="grid md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                   <label class="text-xs font-display tracking-widest text-indigo/60">FIRST NAME</label>
+                   <input type="text" class="w-full border-b border-indigo/20 py-3 focus:outline-none focus:border-gold bg-transparent transition-colors" />
+                </div>
+                <div class="space-y-2">
+                   <label class="text-xs font-display tracking-widest text-indigo/60">LAST NAME</label>
+                   <input type="text" class="w-full border-b border-indigo/20 py-3 focus:outline-none focus:border-gold bg-transparent transition-colors" />
+                </div>
+             </div>
+
+             <div class="space-y-2">
+                <label class="text-xs font-display tracking-widest text-indigo/60">EMAIL ADDRESS</label>
+                <input type="email" class="w-full border-b border-indigo/20 py-3 focus:outline-none focus:border-gold bg-transparent transition-colors" />
+             </div>
+
+             <div class="space-y-2">
+                <label class="text-xs font-display tracking-widest text-indigo/60">TELL US YOUR VISION</label>
+                <textarea rows="4" class="w-full border-b border-indigo/20 py-3 focus:outline-none focus:border-gold bg-transparent transition-colors placeholder:italic placeholder:text-indigo/30" placeholder="Dates, number of travelers, special interests..."></textarea>
+             </div>
+
+             <button type="button" class="w-full py-4 bg-indigo text-gold font-display tracking-widest hover:bg-gold hover:text-indigo transition-all duration-300 shadow-lg mt-4">
+                SEND ENQUIRY
+             </button>
+             <p class="text-center text-xs text-indigo/40 italic mt-4">We respect your privacy. No commitment required.</p>
+          </form>
+       </div>
+
+    </main>
+
+    <!-- Footer (Simplified) -->
+    <footer class="bg-indigo text-cream py-12 border-t border-gold/20 mt-20">
+       <div class="max-w-7xl mx-auto px-6 text-center">
+          <img src="https://i.postimg.cc/Gh9PxZ4H/Untitled-design-(2)-Copy.png" alt="Made For Morocco" class="h-20 w-auto mx-auto mb-8 object-contain" />
+          <div class="flex flex-col md:flex-row justify-center gap-8 md:gap-16 font-display text-xs tracking-widest text-gold mb-8">
+             <a href="/" class="hover:text-white transition-colors">HOME</a>
+             <a href="/#experience" class="hover:text-white transition-colors">COLLECTIONS</a>
+             <a href="/#planner" class="hover:text-white transition-colors">BESPOKE PLANNER</a>
+             <a href="/#contact" class="hover:text-white transition-colors">CONTACT</a>
+          </div>
+          <p class="text-xs opacity-30 font-display">© 2024 MADE FOR MOROCCO. ALL RIGHTS RESERVED.</p>
+       </div>
+    </footer>
+
+  </body>
+</html>
